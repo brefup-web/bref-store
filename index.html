@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BREF STORE | Modern Fashion</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#fff;color:#111}
+a{text-decoration:none;color:inherit}
+.top{background:#111;color:white;text-align:center;padding:9px;font-size:10px;letter-spacing:2px}
+header{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 6%;border-bottom:1px solid #eee}
+.logo{font-size:25px;font-weight:900;letter-spacing:3px}
+nav{display:flex;gap:22px;font-size:12px;font-weight:bold}
+.actions{display:flex;gap:15px;font-size:13px}
+.hero{height:570px;background:linear-gradient(90deg,rgba(0,0,0,.58),rgba(0,0,0,.05)),url('https://images.unsplash.com/photo-1523398002811-999ca8dec234?auto=format&fit=crop&w=1600&q=85') center/cover;display:flex;align-items:center;padding:8%;color:white}
+.hero small{letter-spacing:4px}
+.hero h1{font-size:clamp(42px,8vw,85px);line-height:.98;margin:22px 0;max-width:650px}
+.hero p{font-size:14px;letter-spacing:1px;margin-bottom:28px}
+.btn{display:inline-block;background:white;color:#111;padding:15px 27px;font-size:11px;font-weight:bold;letter-spacing:2px;border:0;cursor:pointer}
+.section{padding:65px 6%}
+.heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:30px}
+.heading h2{font-size:27px;letter-spacing:1px}
+.heading span{font-size:11px;color:#777}
+.categories{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.category{height:300px;position:relative;overflow:hidden;background:#eee}
+.category img{width:100%;height:100%;object-fit:cover;transition:.4s}
+.category:hover img{transform:scale(1.05)}
+.category strong{position:absolute;bottom:22px;left:20px;color:white;font-size:22px;letter-spacing:2px}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product img{width:100%;aspect-ratio:3/4;object-fit:cover;background:#eee}
+.product h3{font-size:13px;margin:12px 0 7px}
+.price{font-size:13px;color:#666}
+.add{margin-top:12px;padding:11px;width:100%;background:#111;color:white;border:0;font-size:11px;letter-spacing:1px;cursor:pointer}
+.banner{background:#151515;color:white;text-align:center;padding:75px 15px}
+.banner h2{font-size:32px;letter-spacing:3px;margin-bottom:12px}
+.banner p{font-size:12px;color:#bbb;margin-bottom:25px}
+footer{background:#111;color:white;padding:45px 6%;text-align:center}
+footer .logo{margin-bottom:15px}
+footer p{font-size:11px;color:#aaa;line-height:2}
+.cart{font-size:12px}
+@media(max-width:650px){
+header{padding:0 4%;height:65px}
+.logo{font-size:20px}
+nav{gap:10px;font-size:10px}
+.actions{gap:8px}
+.hero{height:480px;padding:7%}
+.categories{grid-template-columns:1fr 1fr}
+.category{height:220px}
+.products{grid-template-columns:1fr 1fr;gap:12px}
+.section{padding:45px 4%}
+.heading h2{font-size:21px}
+}
+</style>
+</head>
+<body>
+<div class="top">WELCOME TO BREF STORE — MOROCCO</div>
+<header>
+<div class="logo">BREF.</div>
+<nav>
+<a href="#men">MEN</a>
+<a href="#women">WOMEN</a>
+<a href="#accessories">ACCESSORIES</a>
+</nav>
+<div class="actions">
+<span>♡</span>
+<span class="cart">BAG (<b id="count">0</b>)</span>
+</div>
+</header>
+
+<section class="hero">
+<div>
+<small>THE NEW COLLECTION</small>
+<h1>DEFINE<br>YOUR STYLE.</h1>
+<p>MODERN FASHION. YOUR OWN IDENTITY.</p>
+<a href="#shop" class="btn">SHOP NOW →</a>
+</div>
+</section>
+
+<section class="section" id="shop">
+<div class="heading">
+<h2>EXPLORE COLLECTIONS</h2>
+<span>01 — 03</span>
+</div>
+<div class="categories">
+<a class="category" id="men" href="#products">
+<img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80">
+<strong>MEN</strong>
+</a>
+<a class="category" id="women" href="#products">
+<img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80">
+<strong>WOMEN</strong>
+</a>
+<a class="category" id="accessories" href="#products">
+<img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=700&q=80">
+<strong>ACCESSORIES</strong>
+</a>
+</div>
+</section>
+
+<section class="section" id="products">
+<div class="heading">
+<h2>NEW ARRIVALS</h2>
+<span>DISCOVER MORE →</span>
+</div>
+<div class="products">
+<div class="product">
+<img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=600&q=80">
+<h3>URBAN JACKET</h3>
+<div class="price">399 MAD</div>
+<button class="add" onclick="add()">ADD TO BAG +</button>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=600&q=80">
+<h3>ESSENTIAL T-SHIRT</h3>
+<div class="price">149 MAD</div>
+<button class="add" onclick="add()">ADD TO BAG +</button>
+</div>
+<div class="product">
+<img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=600&q=80">
+<h3>DAILY STREETWEAR</h3>
+<div class="price">249 MAD</div>
+<button class="add" onclick="add()">ADD TO BAG +</button>
+</div>
+</div>
+</section>
+
+<section class="banner">
+<h2>LESS BUT BETTER.</h2>
+<p>STYLE THAT SPEAKS FOR ITSELF.</p>
+<a href="#shop" class="btn">DISCOVER BREF</a>
+</section>
+
+<footer>
+<div class="logo">BREF STORE</div>
+<p>MODERN FASHION · MOROCCO</p>
+<p>Instagram · Contact · Shipping & Returns</p>
+<p>© 2026 BREF STORE. ALL RIGHTS RESERVED.</p>
+</footer>
+
+<script>
+let cart=0;
+function add(){
+cart++;
+document.getElementById('count').textContent=cart;
+alert('Added to your bag!');
+}
+</script>
+</body>
+</html>
